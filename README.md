@@ -212,6 +212,8 @@ Each folder contains documentation, usage examples, setup tips, and real-world i
 *(Add your favorite tutorials, courses, website or docs here.)*
 - [Homeofdevs](https://homeofdevs.com/)
 - [Docker_documen](https://docs.docker.com/)
+- [Code_DEX](https://www.codedex.io/courses)
+- []()
 
 ## 🙌 Contributing
 Feel free to fork this repo, add new tools, and submit a pull request. Contributions are always welcome!
