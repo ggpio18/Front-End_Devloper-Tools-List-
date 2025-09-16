@@ -213,6 +213,8 @@ Each folder contains documentation, usage examples, setup tips, and real-world i
 - [Homeofdevs](https://homeofdevs.com/)
 - [Docker_documen](https://docs.docker.com/)
 - [Code_DEX](https://www.codedex.io/courses)
+- [NextJs](https://nextjs.org/docs)
+- [TheOdinProject](https://www.theodinproject.com/paths/full-stack-javascript)
 - []()
 
 ## 🙌 Contributing
