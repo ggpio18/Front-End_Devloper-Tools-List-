@@ -166,6 +166,7 @@ Each folder contains documentation, usage examples, setup tips, and real-world i
 - [Cypress](https://www.cypress.io/) - Frontend testing tool
 - [Playwright](https://playwright.dev/) - Cross-browser testing
 - [Selenium](https://www.selenium.dev/) - Browser automation
+- [Agent QA](https://github.com/vostride/agent-qa) - AI-assisted end-to-end regression testing for web applications
 
 ## ⚡ Performance Optimization
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse) - Audit tool
